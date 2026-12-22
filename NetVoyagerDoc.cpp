@@ -1,4 +1,4 @@
-/* Copyright (C) 2025-2026 Stefan-Mihai MOGA
+/* Copyright (C) 2025-2027 Stefan-Mihai MOGA
 This file is part of NetVoyager application developed by Stefan-Mihai MOGA.
 Diagnose network issues instantly with real-time ping and traceroute tools in a sleek, user-friendly interface.
 
